@@ -1,0 +1,14 @@
+venv/
+.venv/
+data/dataset.csv
+data/archive.zip
+__pycache__/
+*.pkl
+*.keras
+*.npy
+.DS_Store
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
